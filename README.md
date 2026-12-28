@@ -1,5 +1,7 @@
 # Installation
 
-Dans l’app Zepp, en mode développeur, scanner le QR code du cadran de test.
+Dans l’app Zepp, en mode développeur, scanner un QR code.
 
-![QR test](test-montre-0.2.0-qr.png)
+| Cadran | Cadran de test |
+| --- | --- |
+| ![QR cadran](cadran-0.3.0-qr.png) | ![QR test](test-montre-0.3.0-qr.png) |
